@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan — Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">AM</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+    <nav class="nav" id="primary-navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">WEB DEVELOPER</p>
+        <h1>Building digital experiences that <span>work.</span></h1>
+        <p class="hero-copy">I help small businesses turn ideas into fast, modern and effective websites.</p>
+        <a class="button" href="#contact">Contact me</a>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">AM</div>
+        <p>Available for freelance work</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">ABOUT ME</p>
+      <h2>Clean code. Clear design. Better websites.</h2>
+      <p>I’m Alex, a freelance web developer focused on responsive websites for growing businesses.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="eyebrow">SKILLS</p>
+      <div class="skills">
+        <article><h3>HTML</h3><p>Semantic, accessible structure.</p></article>
+        <article><h3>CSS</h3><p>Responsive layouts and polished UI.</p></article>
+        <article><h3>JavaScript</h3><p>Interactive and useful experiences.</p></article>
+        <article><h3>WordPress</h3><p>Business websites that are easy to manage.</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PROJECTS</p>
+          <h2>Selected work</h2>
+        </div>
+        <a class="text-link" href="#contact">Contact me</a>
+      </div>
+      <div class="projects">
+        <article class="project" id="bright-dental">
+          <div class="project-image project-one"></div>
+          <h3>Bright Dental</h3><p>Business 
+            website</p>
+          <a href="#bright-dental" aria-label="View Bright Dental project">View project</a>
+        </article>
+        <article class="project" id="northline-coffee">
+          <div class="project-image project-two"></div>
+          <h3>Northline Coffee</h3><p>Landing page</p>
+          <a href="#northline-coffee" aria-label="View Northline Coffee project">View project</a>
+        </article>
+        <article class="project" id="atlas-fitness">
+          <div class="project-image project-three"></div>
+          <h3>Atlas Fitness</h3><p>Responsive website</p>
+          <a href="#atlas-fitness" aria-label="View Atlas Fitness project">View project</a>
+        </article>
+        <article class="project" id="oak-and-stone">
+          <div class="project-image project-four"></div>
+          <h3>Oak & Stone</h3><p>Service website</p>
+          <a href="#oak-and-stone" aria-label="View Oak &amp; Stone project">View project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div>
+        <p class="eyebrow">CONTACT</p>
+        <h2>Let’s work together.</h2>
+        <p>Have a website that needs fixing, improving or rebuilding? Send me a message.</p>
+      </div>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+        <small class="error" id="name-error" aria-live="polite"></small>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+        <small class="error" id="email-error" aria-live="polite"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+        <small class="error" id="message-error" aria-live="polite"></small>
+
+        <button class="button" type="submit">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Alex Morgan</span>
+    <a href="#">LinkedIn</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
