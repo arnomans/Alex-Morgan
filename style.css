@@ -120,8 +120,8 @@ h3 {
 }
 
 .avatar {
-  width: 150px;
-  height: 150px;
+  width: 250px;
+  height: 250px;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -179,25 +179,10 @@ article {
 }
 
 .project-image {
-  height: 230px;
+  max-width: 100%;
+  height: auto;
   margin-bottom: 18px;
   background: #292929;
-}
-
-.project-one {
-  background: linear-gradient(135deg,#4a4a4a,#151515);
-}
-
-.project-two {
-  background: linear-gradient(135deg,#252525,#555);
-}
-
-.project-three {
-  background: linear-gradient(135deg,#555,#202020);
-}
-
-.project-four {
-  background: linear-gradient(135deg,#333,#111);
 }
 
 .project a {
